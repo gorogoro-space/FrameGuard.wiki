@@ -1,4 +1,5 @@
 # Messages
+```
 message-enable: "The Plugin Has Been Enabled!"
 message-disable: "The Plugin Has Been Disabled!"
 message-command-reload: "Reload plugin."
@@ -17,3 +18,4 @@ message-block-has-locked-wall-hanging: "ロックされた壁掛けがありま�
 message-execute-commands-from-chat: "チャットからコマンドを実行する必要があるお！"
 message-please-punch-the-target: "対象をパンチしてください。"
 message-purge-the-data: "__DAYS__日より古いデータをパージしました。"
+```
